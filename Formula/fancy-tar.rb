@@ -2,7 +2,7 @@ class FancyTar < Formula
   desc "Tar with progress, file info, encryption, and hash verification"
   homepage "https://github.com/jgiambona/fancy-tar"
   url "https://github.com/jgiambona/fancy-tar/releases/download/v1.10.0/fancy-tar-1.10.0.tar.gz"
-  sha256 "9a86725b522be15311a85952e7e87ce7b2a15edbd1f401e2b1c075ca36793400"
+  sha256 "195c2875adc9d280ce56aa5c8d991b4411d5ae707f75c2da515576c669edb33d"
   license "MIT"
 
   depends_on "pv"
